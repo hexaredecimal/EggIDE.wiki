@@ -1,0 +1,1 @@
+Egg lang and EggIDE. Products of the open source. Init by **Gamma Sibusiso Vincent**.
