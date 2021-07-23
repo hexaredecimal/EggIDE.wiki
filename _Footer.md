@@ -1,1 +1,1 @@
-Egg lang and EggIDE. Products of the open source. Init by **Gamma Sibusiso Vincent**.
+Egg lang and EggIDE. Products of the open source. Init by **Gama Sibusiso Vincent**.
