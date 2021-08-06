@@ -39,6 +39,7 @@ do(
 ```
 
 
+###### [next:Lesson 3](https://github.com/Vincemcking12/EggIDE/wiki/Lesson-3 "Title")
 
 
 
