@@ -8,4 +8,4 @@ It is a **function programming language**. It has support for **arrays**, **stri
 
 I would consider the language a **lisp** dialect, since it uses parentheses to define scopes. But unlike other dialects of list it doesn't use the post fix notation for expression, it uses infix and parentheses. This conveys that simple operators are also functions
 
-###### [next:Lesson 1](https://github.com/Vincemcking12/EggIDE/wiki/Who-came-first%3F "Title")
+###### [next:Lesson 1]( https://github.com/Vincemcking12/EggIDE/wiki/Lesson-1 "Title" )
