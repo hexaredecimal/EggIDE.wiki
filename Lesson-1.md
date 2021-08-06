@@ -60,3 +60,7 @@ do(
 40
 ======== Compiler Success =======
 ```
+
+
+
+###### [next:Lesson 2](https://github.com/Vincemcking12/EggIDE/wiki/Lesson-2 "Title")
