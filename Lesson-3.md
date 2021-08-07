@@ -184,3 +184,5 @@ true
 0
 ======== Compiler Success =======
 ```
+
+###### [next:Lesson 4](https://github.com/Vincemcking12/EggIDE/wiki/Lesson-4 "Title")
